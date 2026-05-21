@@ -1,0 +1,15 @@
+{
+  "name": "chengdu-kindergarten-heatmap",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "postcss": "^8.5.15",
+    "vite": "^5.4.0"
+  }
+}

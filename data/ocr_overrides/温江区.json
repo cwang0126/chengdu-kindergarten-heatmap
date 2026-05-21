@@ -1,0 +1,21 @@
+[
+  {
+    "_note": "OCR read 06 as planned instead of 90 (9→0 misread). Verified from row crop.",
+    "match": {"name": "成都市温江区惠民幼儿园"},
+    "set": {"planned": 90, "rate_text": "100.00%"}
+  },
+  {
+    "_note": "OCR dropped 凫 character. Master roster has 鱼凫幼儿园.",
+    "match": {"name": "成都市温江区鱼幼儿园"},
+    "set": {"name": "成都市温江区鱼凫幼儿园"}
+  },
+  {
+    "match": {"name": "成都市温江区鱼幼儿园林泉分园"},
+    "set": {"name": "成都市温江区鱼凫幼儿园林泉分园"}
+  },
+  {
+    "_note": "OCR: 鱼阳光园区 → real name: 鱼凫幼儿园鱼凫阳光园区",
+    "match": {"name": "成都市温江区鱼幼儿园鱼阳光园区"},
+    "set": {"name": "成都市温江区鱼凫幼儿园鱼凫阳光园区"}
+  }
+]

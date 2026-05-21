@@ -1,0 +1,392 @@
+{
+  "district": "崇州市",
+  "rows": [
+    {
+      "name": "崇州市三江幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市三郎幼儿园",
+      "type": "公办",
+      "planned": 22,
+      "registered": 22,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市中山幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市元通幼儿园",
+      "type": "公办",
+      "planned": 24,
+      "registered": 24,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市元通幼儿园公议园区",
+      "type": "公办",
+      "planned": 21,
+      "registered": 21,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市听江幼儿园",
+      "type": "公办",
+      "planned": 19,
+      "registered": 19,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市大划幼儿园",
+      "type": "公办",
+      "planned": 21,
+      "registered": 21,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市实验幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市实验幼儿园七彩家园区",
+      "type": "公办",
+      "planned": 65,
+      "registered": 65,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市实验幼儿园仁里园区",
+      "type": "公办",
+      "planned": 53,
+      "registered": 53,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市实验幼儿园西河里园区",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市实验幼儿园金带街园区",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市崇平幼儿园",
+      "type": "公办",
+      "planned": 19,
+      "registered": 19,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市崇德幼儿园",
+      "type": "公办",
+      "planned": 16,
+      "registered": 16,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市廖家幼儿园",
+      "type": "公办",
+      "planned": 15,
+      "registered": 15,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市怀远幼儿园",
+      "type": "公办",
+      "planned": 36,
+      "registered": 36,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市怀远幼儿园上元园区",
+      "type": "公办",
+      "planned": 13,
+      "registered": 13,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市怀远幼儿园文井江园区",
+      "type": "公办",
+      "planned": 22,
+      "registered": 22,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市怀远幼儿园泉水园区",
+      "type": "公办",
+      "planned": 39,
+      "registered": 39,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市桤泉幼儿园",
+      "type": "公办",
+      "planned": 21,
+      "registered": 21,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市梓潼幼儿园",
+      "type": "公办",
+      "planned": 22,
+      "registered": 22,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市正东幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市正东幼儿园乐田园区",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市正东幼儿园九龙园区",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市正东幼儿园怡心园区",
+      "type": "公办",
+      "planned": 48,
+      "registered": 48,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市正东幼儿园毛桥(玲珑)园区",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市江源幼儿园",
+      "type": "公办",
+      "planned": 61,
+      "registered": 61,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市济协幼儿园",
+      "type": "公办",
+      "planned": 22,
+      "registered": 22,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市王场幼儿园",
+      "type": "公办",
+      "planned": 18,
+      "registered": 18,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市白头幼儿园",
+      "type": "公办",
+      "planned": 12,
+      "registered": 12,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市绿色实验幼儿园",
+      "type": "公办",
+      "planned": 66,
+      "registered": 66,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市绿色实验幼儿园城市之光园区",
+      "type": "公办",
+      "planned": 88,
+      "registered": 88,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市绿色实验幼儿园明湖园区",
+      "type": "公办",
+      "planned": 124,
+      "registered": 124,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市绿色实验幼儿园滨江园区",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市绿色实验幼儿园石羊园区",
+      "type": "公办",
+      "planned": 53,
+      "registered": 53,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市羊马幼儿园",
+      "type": "公办",
+      "planned": 122,
+      "registered": 122,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市街子金梦幼儿园",
+      "type": "公办",
+      "planned": 45,
+      "registered": 45,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市观胜幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市道明幼儿园",
+      "type": "公办",
+      "planned": 14,
+      "registered": 14,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市锦江幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市隆兴幼儿园",
+      "type": "公办",
+      "planned": 37,
+      "registered": 37,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市隆兴花园幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "崇州市集贤幼儿园",
+      "type": "公办",
+      "planned": 19,
+      "registered": 19,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    }
+  ]
+}

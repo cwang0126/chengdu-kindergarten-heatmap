@@ -1,0 +1,257 @@
+{
+  "district": "青白江区",
+  "rows": [
+    {
+      "name": "成都市青白江区巨人树幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 246,
+      "notFull": false,
+      "rateText": "50.81%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区巨人树幼儿园北区分园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 191,
+      "notFull": false,
+      "rateText": "78.53%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川能投润嘉置业有限公司川化润嘉幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区人和中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区元迪怡城幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区元迪绣川幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区凤凰实验幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区凤华幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区同福幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区团结幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区城厢中心幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区天和幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区天星幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区太阳语华逸幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区巨人树幼儿园南区",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区布歌红阳幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区新蓓蕾东山新城幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区新蓓蕾怡湖幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区润扬同华幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区清泉中心幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区百越长流河幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区祥福中心幼儿园(羊叉河园区)",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区福馨幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区能投润嘉蜀韵幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区锦兰红树幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区陆港第一幼儿园",
+      "type": "公办",
+      "planned": 35,
+      "registered": 35,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区陆港第二幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市青白江区雅居乐童乐幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    }
+  ]
+}

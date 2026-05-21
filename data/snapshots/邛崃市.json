@@ -1,0 +1,392 @@
+{
+  "district": "邛崃市",
+  "rows": [
+    {
+      "name": "邛崃市下坝中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市临济镇中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市临济镇石头幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市临邛镇城南幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市临邛镇西桥幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市冉义镇中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市冉义镇火星幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市凤凰幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市十方堂幼儿园(建设项目名)",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市南宝山镇中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市南街小学十方堂幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市回龙镇平桥幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市城北幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市大同乡中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市天台山镇中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市太和中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市夹关镇中心幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市夹关镇郭坝幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市孔明乡中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市平乐镇中心幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市拱辰幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市文君幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市文昌幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市机关幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市桑园镇南君平中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市水口镇中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市渔唱幼儿园",
+      "type": "公办",
+      "planned": 175,
+      "registered": 175,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市渔桥幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市滨江幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市火井镇蒙正幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市牟礼镇中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市牟礼镇兴贤中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市牟礼镇永丰幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市白鹤幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市示范幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市羊安幼儿园二期(建设项目名)",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市羊安镇中心幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市羊安镇泉水中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市道佐中心幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市金辰幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市马湖幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市高何镇黄坝幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "邛崃市高埂幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    }
+  ]
+}

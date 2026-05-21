@@ -1,0 +1,7 @@
+[
+  {
+    "_note": "OCR dropped 桤 character. Master has 桤泉幼儿园.",
+    "match": {"name": "崇州市泉幼儿园"},
+    "set": {"name": "崇州市桤泉幼儿园"}
+  }
+]

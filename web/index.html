@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>成都市2026年幼儿园报名地图</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="map" aria-label="成都市幼儿园地图"></div>
+
+    <header class="topcard" id="topcard">
+      <div class="topcard__title">
+        <h1>成都市2026年幼儿园报名地图</h1>
+        <span class="topcard__sub" id="updateLabel">加载中…</span>
+      </div>
+    </header>
+
+    <div class="actions" id="actions">
+      <div class="actions__group" role="tablist" aria-label="热力模式">
+        <button id="heatModeRatio" class="actions__seg is-active" type="button" title="按超额报名比 (registered / planned)">比例</button>
+        <button id="heatModeCount" class="actions__seg" type="button" title="按报名人数 (raw demand)">人数</button>
+      </div>
+      <button id="toggleHeatBtn" class="actions__btn is-active" type="button" title="切换热力层显隐">热力</button>
+      <button id="refreshBtn" class="actions__btn" type="button" title="重新拉取 latest.json">刷新</button>
+      <button id="toggleSidebarBtn" class="actions__btn is-active" type="button" title="显隐左侧数据表" aria-expanded="true">数据表</button>
+    </div>
+
+    <aside class="sidebar" id="sidebar" aria-label="幼儿园数据表">
+      <div class="sidebar__head">
+        <label class="sidebar__filter">
+          <span class="sidebar__label">行政区</span>
+          <div class="ms" id="districtMs"></div>
+        </label>
+        <label class="sidebar__filter">
+          <span class="sidebar__label">街道</span>
+          <select id="streetSelect" disabled>
+            <option value="">全部</option>
+          </select>
+        </label>
+        <label class="sidebar__filter">
+          <span class="sidebar__label">性质</span>
+          <div class="ms" id="natureMs"></div>
+        </label>
+        <div class="sidebar__meta" id="sidebarMeta">—</div>
+      </div>
+      <div class="sidebar__tablewrap">
+        <table class="schools" id="schoolsTable">
+          <colgroup>
+            <col />
+            <col class="col-nature" />
+            <col class="col-planned" />
+            <col class="col-registered" />
+            <col class="col-rate" />
+          </colgroup>
+          <thead>
+            <tr>
+              <th data-sort="name">幼儿园</th>
+              <th data-sort="nature" title="办园性质">性质</th>
+              <th data-sort="planned" title="招生人数">招</th>
+              <th data-sort="registered" title="报名人数">报</th>
+              <th data-sort="lotteryRate" title="中签率">中签率</th>
+            </tr>
+          </thead>
+          <tbody id="schoolsBody"></tbody>
+        </table>
+      </div>
+      <div class="sidebar__resizer" id="sidebarResizer" role="separator" aria-orientation="vertical" aria-label="拖动调整侧边栏宽度" title="拖动调整宽度"></div>
+    </aside>
+
+    <aside class="legend" id="legend" aria-label="图例"></aside>
+
+    <div id="status" class="status" hidden></div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

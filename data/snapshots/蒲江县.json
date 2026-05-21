@@ -1,0 +1,185 @@
+{
+  "district": "蒲江县",
+  "rows": [
+    {
+      "name": "北街幼儿园大北街园区",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县五星幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县北街幼儿园朝阳大道园区",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县南街幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县南街幼儿园大兴分园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县城东幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县城北幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县城南幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县城西幼儿园光明分园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县复兴幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县大塘镇幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县天华幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县寿安中心幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县寿安新城幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县成佳镇幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县朝阳湖镇幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县甘溪镇幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江县西来镇幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "蒲江城西幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "金苹果蒲江幼儿园(南幼新城园区)",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    }
+  ]
+}

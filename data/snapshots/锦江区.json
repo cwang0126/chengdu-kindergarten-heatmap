@@ -1,0 +1,392 @@
+{
+  "district": "锦江区",
+  "rows": [
+    {
+      "name": "成都市锦江区东湖幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 197,
+      "notFull": false,
+      "rateText": "50.76%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三幼儿园528园区",
+      "type": "公办",
+      "planned": 150,
+      "registered": 261,
+      "notFull": false,
+      "rateText": "57.47%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第一幼儿园海棠园区",
+      "type": "公办",
+      "planned": 115,
+      "registered": 167,
+      "notFull": false,
+      "rateText": "68.86%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第一幼儿园卓锦园区",
+      "type": "公办",
+      "planned": 90,
+      "registered": 128,
+      "notFull": false,
+      "rateText": "70.31%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三幼儿园汇泉园区",
+      "type": "公办",
+      "planned": 150,
+      "registered": 209,
+      "notFull": false,
+      "rateText": "71.77%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区童蒙幼儿园杨树园区",
+      "type": "公办",
+      "planned": 90,
+      "registered": 123,
+      "notFull": false,
+      "rateText": "73.17%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区芙蓉幼儿园",
+      "type": "公办",
+      "planned": 90,
+      "registered": 113,
+      "notFull": false,
+      "rateText": "79.65%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二幼儿园望江园区",
+      "type": "公办",
+      "planned": 110,
+      "registered": 138,
+      "notFull": false,
+      "rateText": "79.71%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区菱窠幼儿园",
+      "type": "公办",
+      "planned": 110,
+      "registered": 121,
+      "notFull": false,
+      "rateText": "90.91%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三幼儿园国际新城园区",
+      "type": "公办",
+      "planned": 140,
+      "registered": 150,
+      "notFull": false,
+      "rateText": "93.33%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区风华幼儿园",
+      "type": "公办",
+      "planned": 145,
+      "registered": 152,
+      "notFull": false,
+      "rateText": "95.39%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区童蒙幼儿园",
+      "type": "公办",
+      "planned": 110,
+      "registered": 112,
+      "notFull": false,
+      "rateText": "98.21%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区华兴幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 127,
+      "notFull": false,
+      "rateText": "98.43%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第一幼儿园",
+      "type": "公办",
+      "planned": 140,
+      "registered": 140,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第一幼儿园东升园区",
+      "type": "公办",
+      "planned": 55,
+      "registered": 55,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第一幼儿园大观分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第一幼儿园逸景园区",
+      "type": "公办",
+      "planned": 85,
+      "registered": 85,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三幼儿园(含书院园区)",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三幼儿园双桥园区",
+      "type": "公办",
+      "planned": 135,
+      "registered": 135,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三幼儿园国恒街分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三幼儿园大安分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三幼儿园白鹭湾分园",
+      "type": "公办",
+      "planned": 65,
+      "registered": 65,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三幼儿园蒲葵分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三幼儿园金融城分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二幼儿园",
+      "type": "公办",
+      "planned": 80,
+      "registered": 80,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二幼儿园沙河园区",
+      "type": "公办",
+      "planned": 110,
+      "registered": 110,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二幼儿园督院园区",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二幼儿园锦馨园区",
+      "type": "公办",
+      "planned": 80,
+      "registered": 80,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区三官堂街幼儿园",
+      "type": "公办",
+      "planned": 60,
+      "registered": 60,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区东润幼儿园",
+      "type": "公办",
+      "planned": 155,
+      "registered": 155,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区北顺街幼儿园",
+      "type": "公办",
+      "planned": 80,
+      "registered": 80,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区塔子山幼儿园",
+      "type": "公办",
+      "planned": 60,
+      "registered": 60,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区天涯石幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区学府幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区教育科学研究院附属幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区椰树幼儿园",
+      "type": "公办",
+      "planned": 140,
+      "registered": 140,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区牛沙幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区芙蓉幼儿园喜树园区",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区花园街幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区银杏幼儿园",
+      "type": "公办",
+      "planned": 85,
+      "registered": 85,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区锦华(东怡)幼儿园",
+      "type": "公办",
+      "planned": 110,
+      "registered": 110,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区锦绣幼儿园",
+      "type": "公办",
+      "planned": 80,
+      "registered": 80,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市锦江区驷马幼儿园",
+      "type": "公办",
+      "planned": 140,
+      "registered": 140,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    }
+  ]
+}

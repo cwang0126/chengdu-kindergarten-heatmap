@@ -1,0 +1,239 @@
+{
+  "district": "东部新区",
+  "rows": [
+    {
+      "name": "成都东部新区石盘幼儿园卫星园区",
+      "type": "公办",
+      "planned": 50,
+      "registered": 82,
+      "notFull": false,
+      "rateText": "60.98%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区三岔湖幼儿园",
+      "type": "公办",
+      "planned": 123,
+      "registered": 123,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区三岔湖幼儿园八角井园区",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区三岔湖幼儿园新民园区",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区灵仙幼儿园",
+      "type": "公办",
+      "planned": 12,
+      "registered": 12,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区灵仙幼儿园周家园区",
+      "type": "公办",
+      "planned": 52,
+      "registered": 52,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区灵仙幼儿园海大园区",
+      "type": "公办",
+      "planned": 19,
+      "registered": 19,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区石板凳幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区石板凳幼儿园先锋园区",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区石板凳幼儿园高河园区",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区石盘幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区石盘幼儿园山水湖镜园区",
+      "type": "公办",
+      "planned": 62,
+      "registered": 62,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区石盘幼儿园龙马湖园区",
+      "type": "公办",
+      "planned": 44,
+      "registered": 44,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区福田幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区芦葭幼儿园",
+      "type": "公办",
+      "planned": 35,
+      "registered": 35,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区草池幼儿园",
+      "type": "公办",
+      "planned": 99,
+      "registered": 99,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区草池幼儿园三益园区",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区草池幼儿园平桥园区",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区草池幼儿园裕民园区",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区蓝绸带幼儿园平畴园区",
+      "type": "公办",
+      "planned": 74,
+      "registered": 74,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区蓝绸带幼儿园浅山园区",
+      "type": "公办",
+      "planned": 95,
+      "registered": 95,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区蓝绸带幼儿园街邻园区",
+      "type": "公办",
+      "planned": 45,
+      "registered": 45,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区贾家幼儿园",
+      "type": "公办",
+      "planned": 74,
+      "registered": 74,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区贾家幼儿园海螺园区",
+      "type": "公办",
+      "planned": 45,
+      "registered": 45,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区贾家幼儿园环城园区",
+      "type": "公办",
+      "planned": 73,
+      "registered": 73,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都东部新区贾家幼儿园高明园区",
+      "type": "公办",
+      "planned": 32,
+      "registered": 32,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    }
+  ]
+}

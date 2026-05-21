@@ -1,0 +1,6 @@
+# Runtime deps for pipeline/ scripts.
+# Install: python3 -m venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
+rapidocr-onnxruntime>=1.4.4
+opencv-python-headless>=4.13
+pillow>=11
+numpy>=2

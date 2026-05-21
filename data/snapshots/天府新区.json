@@ -1,0 +1,536 @@
+{
+  "district": "天府新区",
+  "rows": [
+    {
+      "name": "四川天府新区第六幼儿园",
+      "type": "公办",
+      "planned": 140,
+      "registered": 355,
+      "notFull": false,
+      "rateText": "39.44%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第一幼儿园",
+      "type": "公办",
+      "planned": 185,
+      "registered": 384,
+      "notFull": false,
+      "rateText": "48.18%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第三幼儿园",
+      "type": "公办",
+      "planned": 190,
+      "registered": 372,
+      "notFull": false,
+      "rateText": "51.08%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区雅悦幼儿园",
+      "type": "公办",
+      "planned": 85,
+      "registered": 157,
+      "notFull": false,
+      "rateText": "54.14%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第十六幼儿园",
+      "type": "公办",
+      "planned": 85,
+      "registered": 147,
+      "notFull": false,
+      "rateText": "57.82%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区幸福麓山幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 157,
+      "notFull": false,
+      "rateText": "63.69%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第五幼儿园",
+      "type": "公办",
+      "planned": 195,
+      "registered": 269,
+      "notFull": false,
+      "rateText": "72.49%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区美岸幼儿园",
+      "type": "公办",
+      "planned": 155,
+      "registered": 208,
+      "notFull": false,
+      "rateText": "74.52%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区华阳幼儿园",
+      "type": "公办",
+      "planned": 160,
+      "registered": 214,
+      "notFull": false,
+      "rateText": "74.77%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第九幼儿园",
+      "type": "公办",
+      "planned": 90,
+      "registered": 118,
+      "notFull": false,
+      "rateText": "76.27%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区润泽幼儿园",
+      "type": "公办",
+      "planned": 135,
+      "registered": 167,
+      "notFull": false,
+      "rateText": "80.84%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第七幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 89,
+      "notFull": false,
+      "rateText": "84.27%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区美岸幼儿园(东区)",
+      "type": "公办",
+      "planned": 30,
+      "registered": 35,
+      "notFull": false,
+      "rateText": "85.71%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区祥鹤二街幼儿园",
+      "type": "公办",
+      "planned": 230,
+      "registered": 258,
+      "notFull": false,
+      "rateText": "89.15%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第四幼儿园",
+      "type": "公办",
+      "planned": 160,
+      "registered": 177,
+      "notFull": false,
+      "rateText": "90.40%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区华阳幼儿园(东区)",
+      "type": "公办",
+      "planned": 55,
+      "registered": 58,
+      "notFull": false,
+      "rateText": "94.83%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第十二幼儿园",
+      "type": "公办",
+      "planned": 170,
+      "registered": 174,
+      "notFull": false,
+      "rateText": "97.70%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区秦皇湖幼儿园",
+      "type": "公办",
+      "planned": 65,
+      "registered": 66,
+      "notFull": false,
+      "rateText": "98.48%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第二十幼儿园",
+      "type": "公办",
+      "planned": 80,
+      "registered": 81,
+      "notFull": false,
+      "rateText": "98.77%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区万安幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区云龙东街幼儿园",
+      "type": "公办",
+      "planned": 110,
+      "registered": 110,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区兴隆幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区华阳幼儿园(南区)",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区华阳幼儿园(西区)",
+      "type": "公办",
+      "planned": 145,
+      "registered": 145,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区双燕幼儿园",
+      "type": "公办",
+      "planned": 55,
+      "registered": 55,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区合江幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区大林幼儿园",
+      "type": "公办",
+      "planned": 95,
+      "registered": 95,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区学思幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区宁安幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区干塘幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区开元幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区成南幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区新兴幼儿园",
+      "type": "公办",
+      "planned": 175,
+      "registered": 175,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区桐湾幼儿园",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区桐湾幼儿园(明溪园区)",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区梦溪幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区正兴幼儿园",
+      "type": "公办",
+      "planned": 110,
+      "registered": 110,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区正兴幼儿园(南区)",
+      "type": "公办",
+      "planned": 55,
+      "registered": 55,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区永兴幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区润朗幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区煎茶幼儿园",
+      "type": "公办",
+      "planned": 95,
+      "registered": 95,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区煎茶幼儿园(文鑫园区)",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区煎茶幼儿园(舞月荷花园区)",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区瑞祥东街幼儿园",
+      "type": "公办",
+      "planned": 145,
+      "registered": 145,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区白沙幼儿园",
+      "type": "公办",
+      "planned": 65,
+      "registered": 65,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区白麓幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区祥鹤三街幼儿园",
+      "type": "公办",
+      "planned": 145,
+      "registered": 145,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第二十幼儿园(隆祥园区)",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第二幼儿园",
+      "type": "公办",
+      "planned": 165,
+      "registered": 165,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第八幼儿园",
+      "type": "公办",
+      "planned": 205,
+      "registered": 205,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第十五幼儿园",
+      "type": "公办",
+      "planned": 175,
+      "registered": 175,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区第十幼儿园",
+      "type": "公办",
+      "planned": 65,
+      "registered": 65,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区籍田幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区精工东路幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区红石幼儿园",
+      "type": "公办",
+      "planned": 115,
+      "registered": 115,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区耘朵幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区耘芽幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区雅州幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川天府新区鹿溪幼儿园",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    }
+  ]
+}

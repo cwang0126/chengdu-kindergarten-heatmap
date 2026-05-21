@@ -1,0 +1,680 @@
+{
+  "district": "成华区",
+  "rows": [
+    {
+      "name": "成都市第十四幼儿园和悦分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 312,
+      "notFull": false,
+      "rateText": "32.05%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十二幼儿园双城园区",
+      "type": "公办",
+      "planned": 75,
+      "registered": 174,
+      "notFull": false,
+      "rateText": "43.10%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十九幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 172,
+      "notFull": false,
+      "rateText": "43.60%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十二幼儿园枫林分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 218,
+      "notFull": false,
+      "rateText": "45.87%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "电子科技大学沙河幼儿园",
+      "type": "公办",
+      "planned": 87,
+      "registered": 169,
+      "notFull": false,
+      "rateText": "51.48%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十八幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 140,
+      "notFull": false,
+      "rateText": "53.57%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十二幼儿园蓝光分园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 84,
+      "notFull": false,
+      "rateText": "59.52%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十三幼儿园华韵分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 164,
+      "notFull": false,
+      "rateText": "60.98%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十四幼儿园汇彩分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 120,
+      "notFull": false,
+      "rateText": "62.50%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十四幼儿园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 39,
+      "notFull": false,
+      "rateText": "64.10%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十二幼儿园西区",
+      "type": "公办",
+      "planned": 75,
+      "registered": 115,
+      "notFull": false,
+      "rateText": "65.22%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市少年儿童业余体育学校附属幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 114,
+      "notFull": false,
+      "rateText": "65.79%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十六幼儿园龙树分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 143,
+      "notFull": false,
+      "rateText": "69.93%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十八幼儿园翔润分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 105,
+      "notFull": false,
+      "rateText": "71.43%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三十幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 139,
+      "notFull": false,
+      "rateText": "71.94%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十二幼儿园北新分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 136,
+      "notFull": false,
+      "rateText": "73.53%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十三幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 98,
+      "notFull": false,
+      "rateText": "76.53%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十七幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 125,
+      "notFull": false,
+      "rateText": "80.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区东秀幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 156,
+      "notFull": false,
+      "rateText": "80.13%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都大学附属第一幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 155,
+      "notFull": false,
+      "rateText": "80.65%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十五幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 93,
+      "notFull": false,
+      "rateText": "80.65%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十三幼儿园华悦分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 120,
+      "notFull": false,
+      "rateText": "83.33%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十三幼儿园枫叶分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 120,
+      "notFull": false,
+      "rateText": "83.33%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十六幼儿园青秀分园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 149,
+      "notFull": false,
+      "rateText": "83.89%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十六幼儿园龙悦分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 87,
+      "notFull": false,
+      "rateText": "86.21%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十二幼儿园东区",
+      "type": "公办",
+      "planned": 75,
+      "registered": 86,
+      "notFull": false,
+      "rateText": "87.21%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区锦绣青城幼儿园迎晖分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 112,
+      "notFull": false,
+      "rateText": "89.29%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十六幼儿园明星分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 76,
+      "notFull": false,
+      "rateText": "98.68%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区万兴幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区东篱幼儿园",
+      "type": "公办",
+      "planned": 175,
+      "registered": 175,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区双庆幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区双悦幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区双瑞幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区和泽幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区和雅幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区和韵幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区和韵幼儿园民兴分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区和韵幼儿园馨韵分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区天府熊猫幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区府青幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区文德幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区沙河阳光幼儿园",
+      "type": "公办",
+      "planned": 164,
+      "registered": 164,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区致顺幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区锦绣青城幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区锦绣青城幼儿园斑竹分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市成华区锦韵幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三十幼儿园童悦分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三十幼儿园童欣分园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第三十幼儿园童睿分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十七幼儿园光合分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十七幼儿园新城分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十七幼儿园新山分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十七幼儿园新旭园区",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十五幼儿园动车分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十五幼儿园爱乐分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十五幼儿园爱博分园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十五幼儿园爱苗分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十八幼儿园慧润分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十八幼儿园朗润分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十六幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十六幼儿园天鹅分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十四幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十四幼儿园东林分园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十四幼儿园楠竹分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十四幼儿园润彩分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十四幼儿园溢彩分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第二十四幼儿园秀水分园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十三幼儿园华兴分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十三幼儿园悦水分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十三幼儿园花城分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十三幼儿园荆翠分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十二幼儿园水碾河园区",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十二幼儿园蜀都分园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十四幼儿园和煦分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市第十四幼儿园和鸣分园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    }
+  ]
+}

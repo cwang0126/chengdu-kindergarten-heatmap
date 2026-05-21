@@ -1,0 +1,698 @@
+{
+  "district": "双流区",
+  "rows": [
+    {
+      "name": "成都市双流区西航港机场路幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 314,
+      "notFull": false,
+      "rateText": "38.22%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区机关第二幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 200,
+      "notFull": false,
+      "rateText": "60.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区西航港常乐幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 196,
+      "notFull": false,
+      "rateText": "61.22%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区东升葛陌幼儿园",
+      "type": "公办",
+      "planned": 180,
+      "registered": 292,
+      "notFull": false,
+      "rateText": "61.64%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区机关幼儿园(贾家巷园区)",
+      "type": "公办",
+      "planned": 90,
+      "registered": 143,
+      "notFull": false,
+      "rateText": "62.94%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区实验幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 189,
+      "notFull": false,
+      "rateText": "63.49%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区协和幼儿园",
+      "type": "公办",
+      "planned": 180,
+      "registered": 271,
+      "notFull": false,
+      "rateText": "66.42%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区机关第一幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 211,
+      "notFull": false,
+      "rateText": "71.09%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区实验第三幼儿园",
+      "type": "公办",
+      "planned": 60,
+      "registered": 84,
+      "notFull": false,
+      "rateText": "71.43%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心第三幼儿园",
+      "type": "公办",
+      "planned": 180,
+      "registered": 249,
+      "notFull": false,
+      "rateText": "72.29%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区协和红瓦幼儿园",
+      "type": "公办",
+      "planned": 90,
+      "registered": 122,
+      "notFull": false,
+      "rateText": "73.77%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区实验第一幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 160,
+      "notFull": false,
+      "rateText": "75.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区西航港星月幼儿园",
+      "type": "公办",
+      "planned": 180,
+      "registered": 239,
+      "notFull": false,
+      "rateText": "75.31%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区东升永福幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 187,
+      "notFull": false,
+      "rateText": "80.21%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区实验幼儿园港都街分园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 172,
+      "notFull": false,
+      "rateText": "87.21%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心第一幼儿园",
+      "type": "公办",
+      "planned": 240,
+      "registered": 270,
+      "notFull": false,
+      "rateText": "88.89%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区协和幼儿园分园",
+      "type": "公办",
+      "planned": 240,
+      "registered": 268,
+      "notFull": false,
+      "rateText": "89.55%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区东升丰乐幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 167,
+      "notFull": false,
+      "rateText": "89.82%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区九江实验幼儿园(石万路园区)",
+      "type": "公办",
+      "planned": 120,
+      "registered": 128,
+      "notFull": false,
+      "rateText": "93.75%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区九江实验幼儿园(石柑路园区)",
+      "type": "公办",
+      "planned": 150,
+      "registered": 159,
+      "notFull": false,
+      "rateText": "94.34%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川大学空港幼儿园",
+      "type": "公办",
+      "planned": 210,
+      "registered": 210,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川大学空港幼儿园紫郡兰园分园",
+      "type": "公办",
+      "planned": 30,
+      "registered": 30,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "四川师范大学附属生物城幼儿园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 125,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都天府国际生物城第一幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都天府国际生物城诺博幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区东升丰乐幼儿园分园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区东升迎春幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区九江万家幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区九江幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区九江幼儿园观澜湖分园",
+      "type": "公办",
+      "planned": 180,
+      "registered": 180,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区九江新城第一幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区九江蛟龙幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区九江龙池幼儿园",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区公兴幼儿园",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区协和三江幼儿园",
+      "type": "公办",
+      "planned": 180,
+      "registered": 180,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区实验幼儿园龙泽分园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区实验第二幼儿园",
+      "type": "公办",
+      "planned": 180,
+      "registered": 180,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区实验第四幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区川大江安幼儿园",
+      "type": "公办",
+      "planned": 180,
+      "registered": 180,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区彭镇幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区彭镇幼儿园启明分园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区彭镇幼儿园柑梓分园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心湖幼儿园(北区)",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心湖幼儿园(南区)",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心第七幼儿园",
+      "type": "公办",
+      "planned": 180,
+      "registered": 180,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心第九幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心第二幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心第五幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心第五幼儿园华府分园",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心第八幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心第六幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心第四幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区怡心骑龙幼儿园",
+      "type": "公办",
+      "planned": 60,
+      "registered": 60,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区机关幼儿园(淳化街园区)",
+      "type": "公办",
+      "planned": 60,
+      "registered": 60,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区机关幼儿园(迎春路园区)",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区机关第二幼儿园分园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区永安幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区空港第一幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区空港第三幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区空港第二幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区空港第五幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区空港第六幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区空港第四幼儿园",
+      "type": "公办",
+      "planned": 120,
+      "registered": 120,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区胜利幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区胜利幼儿园分园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区西航港幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 150,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区西航港幼儿园临江丽苑分园",
+      "type": "公办",
+      "planned": 60,
+      "registered": 60,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区西航港幼儿园爱贝尔分园",
+      "type": "公办",
+      "planned": 60,
+      "registered": 60,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区西航港星月幼儿园月星路分园",
+      "type": "公办",
+      "planned": 90,
+      "registered": 90,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区通江幼儿园",
+      "type": "公办",
+      "planned": 60,
+      "registered": 60,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区金桥幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区金桥红石幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区黄水幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区黄水幼儿园白云分园",
+      "type": "公办",
+      "planned": 25,
+      "registered": 25,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区黄甲幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 75,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区黄龙溪东岳幼儿园",
+      "type": "公办",
+      "planned": 50,
+      "registered": 50,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    },
+    {
+      "name": "成都市双流区黄龙溪幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 100,
+      "notFull": true,
+      "rateText": "100.00%",
+      "lastUpdated": "2026-05-21T14:00:00+08:00"
+    }
+  ]
+}

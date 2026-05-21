@@ -1,0 +1,50 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.python-version
+*.egg-info/
+
+# PaddleOCR model cache (downloaded on first run, large)
+.paddleocr/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode
+.cursor
+
+# Editor
+.idea/
+.vscode/
+*.swp
+
+# Generated / temp
+data/snapshots/**/*.diff.md
+data/snapshots/.legacy/
+!data/snapshots/.gitkeep
+
+# OCR intermediate artifacts (regenerable by pipeline/ocr_images.py from
+# data/source/*.png). Snapshots and ocr_overrides/ stay tracked because
+# they are the persistent output / human-authored corrections.
+data/ocr/
+data/ocr_review/
+data/ocr_debug/
+
+# docs
+docs
+data/source/*
