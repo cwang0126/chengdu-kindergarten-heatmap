@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-21T21:20:55+08:00",
+  "updatedAt": "2026-05-22T22:36:27+08:00",
   "entries": {
     "四川省教育科学研究院附属实验幼儿园": {
       "lng": 104.072011,
@@ -31687,6 +31687,406 @@
       "matchedName": "成都市龙泉驿区果壳幼儿园",
       "adname": "龙泉驿区",
       "queriedAt": "2026-05-21T21:20:55+08:00"
+    },
+    "成都市双流区机关幼儿园（贾家巷园区）": {
+      "lng": 104.194467,
+      "lat": 30.809234,
+      "address": "四川省成都市新都区红星路516号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "机关幼儿园",
+      "adname": "新都区",
+      "queriedAt": "2026-05-22T22:35:51+08:00"
+    },
+    "成都市双流区九江实验幼儿园（石万路园区）": {
+      "lng": 103.925073,
+      "lat": 30.630445,
+      "address": "四川省成都市双流区石万路66号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市双流区九江实验幼儿园(石万路园区)",
+      "adname": "双流区",
+      "queriedAt": "2026-05-22T22:35:52+08:00"
+    },
+    "成都市双流区九江实验幼儿园（石柑路园区）": {
+      "lng": 103.928648,
+      "lat": 30.630188,
+      "address": "四川省成都市双流区石柑路99号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市双流区九江实验幼儿园(石柑路园区)",
+      "adname": "双流区",
+      "queriedAt": "2026-05-22T22:35:52+08:00"
+    },
+    "成都市双流区怡心湖幼儿园（北区）": {
+      "lng": 104.008608,
+      "lat": 30.474224,
+      "address": "四川省成都市双流区怡心街道莲青路699号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市双流区怡心湖幼儿园(南区)",
+      "adname": "双流区",
+      "queriedAt": "2026-05-22T22:35:53+08:00"
+    },
+    "成都市双流区怡心湖幼儿园（南区）": {
+      "lng": 104.008608,
+      "lat": 30.474224,
+      "address": "四川省成都市双流区怡心街道莲青路699号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市双流区怡心湖幼儿园(南区)",
+      "adname": "双流区",
+      "queriedAt": "2026-05-22T22:35:55+08:00"
+    },
+    "成都市双流区机关幼儿园（淳化街园区）": {
+      "lng": 104.194467,
+      "lat": 30.809234,
+      "address": "四川省成都市新都区红星路516号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "机关幼儿园",
+      "adname": "新都区",
+      "queriedAt": "2026-05-22T22:35:59+08:00"
+    },
+    "成都市双流区机关幼儿园（迎春路园区）": {
+      "lng": 103.923723,
+      "lat": 30.553932,
+      "address": "四川省成都市双流区东升街道永安路五段228号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "成都市双流区机关第一幼儿园",
+      "adname": "双流区",
+      "queriedAt": "2026-05-22T22:36:01+08:00"
+    },
+    "都市双流区胜利幼儿园": {
+      "lng": 103.895482,
+      "lat": 30.539042,
+      "address": "四川省成都市双流区晓月二路216号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "成都市双流区胜利幼儿园晓月路园区",
+      "adname": "双流区",
+      "queriedAt": "2026-05-22T22:36:02+08:00"
+    },
+    "北京第二外国语学院成都附属幼儿园（成都市武侯区第五幼儿园分园）": {
+      "lng": 104.000972,
+      "lat": 30.622409,
+      "address": "四川省成都市武侯区聚萃街359号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "北京第二外国语学院成都附属幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:02+08:00"
+    },
+    "成都市第十一幼儿园（桐梓林园区）": {
+      "lng": 104.05821,
+      "lat": 30.614504,
+      "address": "四川省成都市武侯区新光路5号附1号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市第十一幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:03+08:00"
+    },
+    "成都市武侯区第八幼儿园（成都市第十幼儿园碧云园区）": {
+      "lng": 104.030777,
+      "lat": 30.638837,
+      "address": "四川省成都市武侯区广福桥碧云天碧云路106号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "成都市第十幼儿园(碧云分园)",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:07+08:00"
+    },
+    "成都市武侯区第九幼儿园（成都市第十幼儿园丽都园区）": {
+      "lng": 104.032703,
+      "lat": 30.623796,
+      "address": "四川省成都市武侯区丽都路513号5栋",
+      "source": "amap_text_search",
+      "confidence": "low",
+      "matchedName": "成都市第十幼儿园丽都园区",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:08+08:00"
+    },
+    "成都市武侯区第十八幼儿园（成都市武侯区第一幼儿园智勇园区）": {
+      "lng": 103.98036,
+      "lat": 30.616691,
+      "address": "四川省成都市武侯区智勇巷18号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区第十八幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:08+08:00"
+    },
+    "成都市武侯区望江幼儿园（成都市武侯区第十二幼儿园分园）": {
+      "lng": 104.08312,
+      "lat": 30.622888,
+      "address": "四川省成都市武侯区郭家桥南街239号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区望江幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:09+08:00"
+    },
+    "成都市武侯区福锦路一段幼儿园（成都市第十一幼儿园福锦路园区）": {
+      "lng": 103.99353,
+      "lat": 30.612143,
+      "address": "四川省成都市武侯区千秀路1067号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "成都市第十一幼儿园(福锦园区)",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:10+08:00"
+    },
+    "成都市武侯区第二十七幼儿园（成都市武侯区第三幼儿园百花园区）": {
+      "lng": 104.034347,
+      "lat": 30.649378,
+      "address": "四川省成都市武侯区百吉街百花小区52号和谐苑内",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区第二十七幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:10+08:00"
+    },
+    "成都市武侯区第二十五幼儿园（成都市武侯区第二幼儿园分园）": {
+      "lng": 104.058925,
+      "lat": 30.621282,
+      "address": "四川省成都市武侯区玉通巷3号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区第二十五幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:11+08:00"
+    },
+    "成都市武侯区第二十八幼儿园（成都市第十一幼儿园弟维园区）": {
+      "lng": 104.061561,
+      "lat": 30.644624,
+      "address": "四川省成都市武侯区黉门街27号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "成都市第十一幼儿园(弟维园区)",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:12+08:00"
+    },
+    "成都市武侯区第二十六幼儿园（成都市第二十二幼儿园双安园区）": {
+      "lng": 104.015669,
+      "lat": 30.643079,
+      "address": "四川省成都市武侯区双安西巷2号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区第二十六幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:12+08:00"
+    },
+    "成都市武侯区第二十四幼儿园（成都市第三十八幼儿园行知园区）": {
+      "lng": 104.01726,
+      "lat": 30.640491,
+      "address": "四川省成都市武侯区双丰东路90号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区第二十四幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:13+08:00"
+    },
+    "成都市武侯区第十七幼儿园（成都市武侯区簇桥中心幼儿园七里园区）": {
+      "lng": 103.977407,
+      "lat": 30.609458,
+      "address": "四川省成都市武侯区双凤一路97号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区第十七幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:13+08:00"
+    },
+    "成都市武侯区第十九幼儿园（成都市第二十一幼儿园百草园区）": {
+      "lng": 104.006145,
+      "lat": 30.621855,
+      "address": "四川省成都市武侯区簇锦街道千龙路121号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区第十九幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:14+08:00"
+    },
+    "成都市武侯区第十五幼儿园（成都市第二十一幼儿园智达园区）": {
+      "lng": 103.983927,
+      "lat": 30.612304,
+      "address": "四川省成都市武侯区智达二路965号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区第十五幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:15+08:00"
+    },
+    "成都市武侯区第四十一幼儿园（成都市第三十三幼儿园太平园区）": {
+      "lng": 104.012627,
+      "lat": 30.632633,
+      "address": "四川省成都市武侯区太平园东四街92号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "武侯区第四十一幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:15+08:00"
+    },
+    "成都市武侯区第四十六幼儿园（成都市第二十幼儿园分园）": {
+      "lng": 104.000164,
+      "lat": 30.646079,
+      "address": "四川省成都市武侯区晋吉东一街62号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区第四十六幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:16+08:00"
+    },
+    "成都市武侯区簇桥中心幼儿园（成都市第三十五幼儿园）": {
+      "lng": 103.994773,
+      "lat": 30.601979,
+      "address": "四川省成都市武侯区簇锦南路96号(簇桥地铁站A口步行490米)",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市武侯区簇桥中心幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:16+08:00"
+    },
+    "成都市西蜀实验幼儿园（成都市第三十六幼儿园）": {
+      "lng": 103.972511,
+      "lat": 30.647877,
+      "address": "四川省成都市武侯区西蜀实验幼儿园东北门旁",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "成都市第三十六幼儿园",
+      "adname": "武侯区",
+      "queriedAt": "2026-05-22T22:36:17+08:00"
+    },
+    "成都市郫都区犀浦幼儿园（福梓园区）": {
+      "lng": 103.986775,
+      "lat": 30.751176,
+      "address": "四川省成都市郫都区龙吟路与龙梓街交叉口西60米",
+      "source": "amap_text_search",
+      "confidence": "low",
+      "matchedName": "犀浦街道幼儿园福梓路园区",
+      "adname": "郫都区",
+      "queriedAt": "2026-05-22T22:36:19+08:00"
+    },
+    "成都市郫都区唐昌镇幼儿园（留驾园区）": {
+      "lng": 103.813712,
+      "lat": 30.900128,
+      "address": "四川省成都市郫都区留驾路与安唐路交叉口西180米",
+      "source": "amap_text_search",
+      "confidence": "low",
+      "matchedName": "唐昌镇幼儿园留驾园区",
+      "adname": "郫都区",
+      "queriedAt": "2026-05-22T22:36:19+08:00"
+    },
+    "成都市郫都区润弘凉水井幼儿园（岷阳园区）": {
+      "lng": 103.901238,
+      "lat": 30.800421,
+      "address": "四川省成都市郫都区凉水街81号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "润弘凉水井幼儿园",
+      "adname": "郫都区",
+      "queriedAt": "2026-05-22T22:36:20+08:00"
+    },
+    "成都市郫都区润弘双柏幼儿园（科创新城园区）": {
+      "lng": 103.902454,
+      "lat": 30.789304,
+      "address": "四川省成都市郫都区创智东一路1号(蜀新大道地铁站B口步行250米)",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "润弘双柏幼儿园",
+      "adname": "郫都区",
+      "queriedAt": "2026-05-22T22:36:21+08:00"
+    },
+    "成都市郫都区润弘望丛幼儿园（安德两路口园区）": {
+      "lng": 103.866723,
+      "lat": 30.808168,
+      "address": "四川省成都市郫都区郫筒镇望帝路290号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "润弘望丛幼儿园",
+      "adname": "郫都区",
+      "queriedAt": "2026-05-22T22:36:21+08:00"
+    },
+    "成都市郫都区润弘檬柏幼儿园（北部新城园区）": {
+      "lng": 103.909181,
+      "lat": 30.805033,
+      "address": "四川省成都市郫都区檬柏西路175号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "润弘檬柏幼儿园",
+      "adname": "郫都区",
+      "queriedAt": "2026-05-22T22:36:22+08:00"
+    },
+    "成都市郫都区郫筒街道长青路幼儿园（三四八园区）": {
+      "lng": 103.896358,
+      "lat": 30.808769,
+      "address": "四川省成都市郫都区环青路5号",
+      "source": "amap_text_search",
+      "confidence": "medium",
+      "matchedName": "郫都区郫筒街道长青路幼儿园",
+      "adname": "郫都区",
+      "queriedAt": "2026-05-22T22:36:22+08:00"
+    },
+    "金堂县第二幼儿园星文园": {
+      "lng": 104.450636,
+      "lat": 30.864139,
+      "address": "四川省成都市金堂县栖贤街道文星路1550号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "金堂县第二幼儿园星文园",
+      "adname": "金堂县",
+      "queriedAt": "2026-05-22T22:36:22+08:00"
+    },
+    "金堂县第四幼儿园川福号社区": {
+      "lng": 104.458247,
+      "lat": 30.841927,
+      "address": "四川省成都市金堂县金堂县第四幼儿园南1门旁",
+      "source": "amap_text_search",
+      "confidence": "low",
+      "matchedName": "金堂四幼",
+      "adname": "金堂县",
+      "queriedAt": "2026-05-22T22:36:24+08:00"
+    },
+    "成都市金牛交子幼儿园第一园（九里堤园区）": {
+      "lng": 104.055697,
+      "lat": 30.692842,
+      "address": "四川省成都市金牛区圃园南一路与圃园横街交叉口东北150米",
+      "source": "amap_text_search",
+      "confidence": "low",
+      "matchedName": "成都市金牛交子幼儿园第九园圃园路园区",
+      "adname": "金牛区",
+      "queriedAt": "2026-05-22T22:36:25+08:00"
+    },
+    "成都市第三幼儿园（含书院园区）": {
+      "lng": 104.08445,
+      "lat": 30.659757,
+      "address": "四川省成都市锦江区干槐树街16号(市二医院地铁站D口步行240米)",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市第三幼儿园(干槐树街)",
+      "adname": "锦江区",
+      "queriedAt": "2026-05-22T22:36:26+08:00"
+    },
+    "成都市锦江区锦华（东怡）幼儿园": {
+      "lng": 104.104033,
+      "lat": 30.61666,
+      "address": "四川省成都市锦江区东怡街67号",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市锦江区锦华幼儿园",
+      "adname": "锦江区",
+      "queriedAt": "2026-05-22T22:36:26+08:00"
+    },
+    "成都市第六幼儿园文庙新区（新建）": {
+      "lng": 104.051392,
+      "lat": 30.653485,
+      "address": "四川省成都市青羊区锦里西路16号(小南街地铁站D口步行190米)",
+      "source": "amap_text_search",
+      "confidence": "high",
+      "matchedName": "成都市第六幼儿园文庙新区",
+      "adname": "青羊区",
+      "queriedAt": "2026-05-22T22:36:27+08:00"
     }
   }
 }

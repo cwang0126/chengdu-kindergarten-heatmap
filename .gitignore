@@ -39,11 +39,12 @@ data/snapshots/.legacy/
 !data/snapshots/.gitkeep
 
 # OCR intermediate artifacts (regenerable by pipeline/ocr_images.py from
-# data/source/*.png). Snapshots and ocr_overrides/ stay tracked because
-# they are the persistent output / human-authored corrections.
+# data/source/*.png). Only snapshots are tracked — overrides/, review/ and
+# debug/ are working scratch space for the OCR flow.
 data/ocr/
 data/ocr_review/
 data/ocr_debug/
+data/ocr_overrides/
 
 # docs
 docs

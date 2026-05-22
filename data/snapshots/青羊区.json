@@ -5,109 +5,118 @@
       "name": "成都市泡桐树幼儿园",
       "type": "公办",
       "planned": 100,
-      "registered": 362,
+      "registered": 371,
       "notFull": false,
-      "rateText": "27.62%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "26.95%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市实验小学附属幼儿园",
       "type": "公办",
       "planned": 75,
-      "registered": 149,
+      "registered": 154,
       "notFull": false,
-      "rateText": "50.34%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "48.70%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市金沙幼儿园",
       "type": "公办",
       "planned": 100,
-      "registered": 168,
+      "registered": 176,
       "notFull": false,
-      "rateText": "59.52%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "56.82%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第五幼儿园培风分园",
       "type": "公办",
       "planned": 100,
-      "registered": 162,
+      "registered": 164,
       "notFull": false,
-      "rateText": "61.73%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "60.98%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市青羊区天府幼儿园",
       "type": "公办",
       "planned": 100,
-      "registered": 145,
+      "registered": 152,
       "notFull": false,
-      "rateText": "68.97%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
-    },
-    {
-      "name": "成都市第六幼儿园文庙新区(新建)",
-      "type": "公办",
-      "planned": 50,
-      "registered": 72,
-      "notFull": false,
-      "rateText": "69.44%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "65.79%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第五幼儿园广益园",
       "type": "公办",
       "planned": 125,
-      "registered": 175,
+      "registered": 178,
       "notFull": false,
-      "rateText": "71.43%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "70.22%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
+    },
+    {
+      "name": "成都市第六幼儿园文庙新区（新建）",
+      "type": "公办",
+      "planned": 50,
+      "registered": 71,
+      "notFull": false,
+      "rateText": "70.42%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第六幼儿园清波园区",
       "type": "公办",
       "planned": 125,
-      "registered": 172,
+      "registered": 175,
       "notFull": false,
-      "rateText": "72.67%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "71.43%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市实验小学附属幼儿园马厂坝分园",
       "type": "公办",
       "planned": 100,
-      "registered": 134,
+      "registered": 138,
       "notFull": false,
-      "rateText": "74.63%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "72.46%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第五幼儿园浣花分园",
       "type": "公办",
       "planned": 75,
-      "registered": 100,
+      "registered": 101,
       "notFull": false,
-      "rateText": "75.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "74.26%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市青羊区天府幼儿园万家湾分园",
       "type": "公办",
       "planned": 125,
-      "registered": 145,
+      "registered": 151,
       "notFull": false,
-      "rateText": "86.21%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "82.78%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市金沙幼儿园光耀园",
       "type": "公办",
       "planned": 100,
-      "registered": 115,
+      "registered": 118,
       "notFull": false,
-      "rateText": "86.96%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "84.75%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
+    },
+    {
+      "name": "成都市第六幼儿园万家湾园区",
+      "type": "公办",
+      "planned": 100,
+      "registered": 117,
+      "notFull": false,
+      "rateText": "85.47%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第六幼儿园百仁园区",
@@ -116,34 +125,34 @@
       "registered": 141,
       "notFull": false,
       "rateText": "88.65%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
-    },
-    {
-      "name": "成都市第六幼儿园万家湾园区",
-      "type": "公办",
-      "planned": 100,
-      "registered": 109,
-      "notFull": false,
-      "rateText": "91.74%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
-    },
-    {
-      "name": "成都市泡桐树幼儿园苏坡园",
-      "type": "公办",
-      "planned": 125,
-      "registered": 131,
-      "notFull": false,
-      "rateText": "95.42%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市实验小学附属幼儿园万家湾分园",
       "type": "公办",
       "planned": 100,
-      "registered": 104,
+      "registered": 111,
       "notFull": false,
-      "rateText": "96.15%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "90.09%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
+    },
+    {
+      "name": "成都市泡桐树幼儿园苏坡园",
+      "type": "公办",
+      "planned": 125,
+      "registered": 135,
+      "notFull": false,
+      "rateText": "92.59%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
+    },
+    {
+      "name": "成都市第五幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 103,
+      "notFull": false,
+      "rateText": "97.09%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市实验小学附属幼儿园文翁分园",
@@ -152,7 +161,7 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市实验小学附属幼儿园文苑分园",
@@ -161,7 +170,7 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市实验小学附属幼儿园蔡桥分园",
@@ -170,7 +179,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市实验小学附属幼儿园高坎分园",
@@ -179,7 +188,7 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市泡桐树幼儿园万蕊园",
@@ -188,7 +197,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市泡桐树幼儿园中鹏园",
@@ -197,7 +206,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市泡桐树幼儿园培风园",
@@ -206,7 +215,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市泡桐树幼儿园桐思园",
@@ -215,7 +224,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市泡桐树幼儿园清源园",
@@ -224,16 +233,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
-    },
-    {
-      "name": "成都市第五幼儿园",
-      "type": "公办",
-      "planned": 100,
-      "registered": 100,
-      "notFull": true,
-      "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第五幼儿园清波分园",
@@ -242,7 +242,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第五幼儿园温馨分园",
@@ -251,7 +251,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第六幼儿园",
@@ -260,7 +260,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第六幼儿园文庙园区",
@@ -269,7 +269,7 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第六幼儿园蔡桥园区",
@@ -278,7 +278,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市第六幼儿园龙嘴B区",
@@ -287,7 +287,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市金沙幼儿园光华园",
@@ -296,7 +296,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市金沙幼儿园华严园",
@@ -305,7 +305,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市金沙幼儿园红碾园",
@@ -314,7 +314,7 @@
       "registered": 125,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市青羊区天府幼儿园锦绣园",
@@ -323,7 +323,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市青羊区天府幼儿园鸣翠分园",
@@ -332,7 +332,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市青羊区天府菁芙蓉幼儿园",
@@ -341,7 +341,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     }
   ]
 }

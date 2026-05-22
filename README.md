@@ -37,32 +37,42 @@ npm run build && npm run preview
 
 ## 添加新数据
 
-数据更新只涉及两类输入，都放在 `data/source/` 目录下。
+数据更新有两类输入，都放在 `data/source/` 目录下。
 
-### 1. 更新幼儿园名单（教育局发布新版 Excel 时）
+### 1. 更新幼儿园名单（教育局发布新版名单 Excel 时）
 
-把新的 Excel 覆盖到：
+把新的名单 Excel 覆盖到：
 
 ```
 data/source/2026年成都幼儿园名单.xlsx
 ```
 
+然后执行：
+
+```bash
+python3 pipeline/parse_excel.py        # 解析名单 → data/master.json
+```
+
+### 2. 更新各区报名 / 中签率数据
+
+主线流程：拿到当日汇总 Excel（覆盖全部 23 个区），命名格式如：
+
+```
+data/source/成都幼儿园各区报名表_YYYY.MM.DD_final.xlsx
+```
+
 然后依次执行：
 
 ```bash
-python3 pipeline/parse_excel.py        # 解析 Excel
-python3 pipeline/geocode_schools.py    # 给新增地址做地理编码
-python3 pipeline/merge_snapshot.py     # 重新生成 data/latest.json
+python3 pipeline/parse_enrollment_excel.py   # → 写入 23 份 data/snapshots/<区>.json
+python3 pipeline/geocode_schools.py          # 给新增的分园/暂定名做地理编码
+python3 pipeline/merge_snapshot.py           # 重新生成 data/latest.json
 ```
 
-### 2. 新增某个区的报名 / 中签率截图
+> 默认读取 `data/source/成都幼儿园各区报名表_2026.05.22_final.xlsx`；如要解析其它文件，把路径作为参数传给 `parse_enrollment_excel.py`。
 
-把新截图（`.jpg` 或 `.png`）放进 `data/source/` 目录，例如：
+### 备选：从单区截图 OCR 入库
 
-```
-data/source/2026锦江区幼儿园报名.png
-```
-
-随后在 Cursor 中附上这张图片，告诉 AI 类似 _"OCR 这张图并更新数据"_ 或 _"导入新截图"_，并说明是哪个区的截图。AI 会自动识别表格、写入 `data/snapshots/<区>.json`，并重新生成前端使用的 `data/latest.json`。
+如果某个区只有截图、暂时拿不到汇总 Excel，可以走 OCR 流程：把截图（`.jpg` / `.png`）放进 `data/source/`，然后在 Cursor 中附上这张图片，告诉 AI 类似 _"OCR 这张图并更新数据"_ 或 _"导入新截图"_，并说明是哪个区的截图。AI 会识别表格并写入 `data/snapshots/<区>.json`，之后再跑 `geocode_schools.py` + `merge_snapshot.py`。
 
 > 如果某个学校的位置被标错了，可以直接修改 `data/geocodes.json` 中对应条目，并把 `source` 改为 `"manual"`，之后再跑脚本时就不会被覆盖。

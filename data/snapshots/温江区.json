@@ -5,91 +5,109 @@
       "name": "成都市温江区光华实验幼儿园",
       "type": "公办",
       "planned": 120,
-      "registered": 343,
+      "registered": 344,
       "notFull": false,
-      "rateText": "34.99%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "34.88%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区政通幼儿园",
       "type": "公办",
       "planned": 125,
-      "registered": 281,
+      "registered": 280,
       "notFull": false,
-      "rateText": "44.48%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "44.64%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "西南财经大学附属幼儿园",
       "type": "公办",
       "planned": 100,
-      "registered": 224,
+      "registered": 222,
       "notFull": false,
-      "rateText": "44.64%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "45.05%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区鹏程幼儿园",
       "type": "公办",
       "planned": 150,
-      "registered": 312,
+      "registered": 316,
       "notFull": false,
-      "rateText": "48.08%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "47.47%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区光华启梦幼儿园",
       "type": "公办",
       "planned": 150,
-      "registered": 299,
+      "registered": 300,
       "notFull": false,
-      "rateText": "50.17%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
-    },
-    {
-      "name": "成都师范学院附属柳河幼儿园",
-      "type": "公办",
-      "planned": 75,
-      "registered": 131,
-      "notFull": false,
-      "rateText": "57.25%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "50.00%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区实验幼儿园祥和分园",
       "type": "公办",
       "planned": 60,
-      "registered": 103,
+      "registered": 105,
       "notFull": false,
-      "rateText": "58.25%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "57.14%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
+    },
+    {
+      "name": "成都师范学院附属柳河幼儿园",
+      "type": "公办",
+      "planned": 75,
+      "registered": 130,
+      "notFull": false,
+      "rateText": "57.69%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区实验幼儿园",
       "type": "公办",
       "planned": 180,
-      "registered": 266,
+      "registered": 268,
       "notFull": false,
-      "rateText": "67.67%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "67.16%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区金马第三幼儿园",
       "type": "公办",
       "planned": 120,
-      "registered": 158,
+      "registered": 155,
       "notFull": false,
-      "rateText": "75.95%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "77.42%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区天府第三幼儿园",
       "type": "公办",
       "planned": 150,
-      "registered": 181,
+      "registered": 186,
       "notFull": false,
-      "rateText": "82.87%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "80.65%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
+    },
+    {
+      "name": "成都市温江区花都幼儿园",
+      "type": "公办",
+      "planned": 240,
+      "registered": 283,
+      "notFull": false,
+      "rateText": "84.81%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
+    },
+    {
+      "name": "成都市温江区共和路幼儿园",
+      "type": "公办",
+      "planned": 150,
+      "registered": 176,
+      "notFull": false,
+      "rateText": "85.23%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区光华瑞泉幼儿园",
@@ -98,34 +116,25 @@
       "registered": 105,
       "notFull": false,
       "rateText": "85.71%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
-    },
-    {
-      "name": "成都市温江区花都幼儿园",
-      "type": "公办",
-      "planned": 240,
-      "registered": 280,
-      "notFull": false,
-      "rateText": "85.71%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区涌泉第四幼儿园",
       "type": "公办",
       "planned": 120,
-      "registered": 137,
+      "registered": 138,
       "notFull": false,
-      "rateText": "87.59%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "86.96%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
-      "name": "成都市温江区共和路幼儿园",
+      "name": "成都市温江区天府游家渡幼儿园",
       "type": "公办",
-      "planned": 150,
-      "registered": 171,
+      "planned": 60,
+      "registered": 68,
       "notFull": false,
-      "rateText": "87.72%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "88.24%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区鱼凫幼儿园林泉分园",
@@ -134,25 +143,16 @@
       "registered": 168,
       "notFull": false,
       "rateText": "89.29%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区光华新城幼儿园",
       "type": "公办",
       "planned": 150,
-      "registered": 166,
+      "registered": 167,
       "notFull": false,
-      "rateText": "90.36%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
-    },
-    {
-      "name": "成都市温江区天府游家渡幼儿园",
-      "type": "公办",
-      "planned": 60,
-      "registered": 63,
-      "notFull": false,
-      "rateText": "95.24%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "89.82%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区红桥幼儿园",
@@ -161,7 +161,7 @@
       "registered": 91,
       "notFull": false,
       "rateText": "98.90%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区万春镇中心幼儿园",
@@ -170,7 +170,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区万春镇中心幼儿园大庆蜀苑园区",
@@ -179,7 +179,7 @@
       "registered": 25,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区万春镇中心幼儿园高山园区",
@@ -188,7 +188,7 @@
       "registered": 25,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区万春镇第一幼儿园",
@@ -197,7 +197,7 @@
       "registered": 125,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区万春镇第三幼儿园",
@@ -206,16 +206,16 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
-      "name": "成都市温江区万春镇第三幼儿园(鹭湖宫园区)",
+      "name": "成都市温江区万春镇第三幼儿园（鹭湖宫园区）",
       "type": "公办",
       "planned": 50,
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区万春镇第二幼儿园",
@@ -224,7 +224,7 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区光祈学府幼儿园",
@@ -233,7 +233,7 @@
       "registered": 150,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区光祈幼儿园",
@@ -242,7 +242,7 @@
       "registered": 150,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区光祈幼儿园金乐乐园区",
@@ -251,7 +251,7 @@
       "registered": 80,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区南城幼儿园",
@@ -260,7 +260,7 @@
       "registered": 150,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区和居路幼儿园",
@@ -269,7 +269,7 @@
       "registered": 65,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区和盛镇中心幼儿园",
@@ -278,7 +278,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区和盛镇中心幼儿园星艺阳光园区",
@@ -287,7 +287,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区和盛镇中心幼儿园柳江园区",
@@ -296,7 +296,7 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区和盛镇友庆幼儿园",
@@ -305,7 +305,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区寿安镇中心幼儿园",
@@ -314,7 +314,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区寿安镇中心幼儿园佳宝园区",
@@ -323,7 +323,7 @@
       "registered": 20,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区寿安镇中心幼儿园喻庙办园点",
@@ -332,7 +332,7 @@
       "registered": 25,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区寿安镇中心幼儿园复兴办园点",
@@ -341,7 +341,7 @@
       "registered": 25,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区寿安镇中心幼儿园明德办园点",
@@ -350,7 +350,7 @@
       "registered": 25,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区寿安镇中心幼儿园玉石办园点",
@@ -359,7 +359,7 @@
       "registered": 25,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区康城幼儿园",
@@ -368,7 +368,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区惠民幼儿园",
@@ -377,7 +377,7 @@
       "registered": 90,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区惠民幼儿园爱仁堡园区",
@@ -386,7 +386,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区惠民幼儿园锦绣分园",
@@ -395,7 +395,7 @@
       "registered": 90,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区柳城幼儿园",
@@ -404,7 +404,7 @@
       "registered": 210,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区柳城幼儿园城北未来园区",
@@ -413,7 +413,7 @@
       "registered": 20,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区柳岸锦城幼儿园",
@@ -422,7 +422,7 @@
       "registered": 90,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区永宁幼儿园",
@@ -431,7 +431,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区永宁芙蓉幼儿园",
@@ -440,7 +440,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区永盛中心幼儿园",
@@ -449,7 +449,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区海科幼儿园",
@@ -458,7 +458,7 @@
       "registered": 90,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区涌泉第五幼儿园",
@@ -467,7 +467,7 @@
       "registered": 150,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区蓓乐幼儿园",
@@ -476,7 +476,7 @@
       "registered": 150,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区通平幼儿园",
@@ -485,7 +485,7 @@
       "registered": 25,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区金马中心幼儿园",
@@ -494,7 +494,7 @@
       "registered": 90,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区金马中心幼儿园译美园区",
@@ -503,7 +503,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区金马中心幼儿园金泉园区",
@@ -512,7 +512,7 @@
       "registered": 100,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区鱼凫幼儿园",
@@ -521,7 +521,7 @@
       "registered": 150,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市温江区鱼凫幼儿园鱼凫阳光园区",
@@ -530,7 +530,7 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都师范学院附属和盛幼儿园",
@@ -539,7 +539,7 @@
       "registered": 25,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     }
   ]
 }

@@ -1,7 +1,0 @@
-[
-  {
-    "_note": "OCR missed registered cell '84'. Verified: 75/84 = 89.29%.",
-    "match": {"name": "成都市金牛区机关第三幼儿园花照分园", "planned": 75},
-    "set": {"registered": 84, "rate_text": "89.29%"}
-  }
-]

@@ -5,37 +5,37 @@
       "name": "成都市新都区机关幼儿园",
       "type": "公办",
       "planned": 108,
-      "registered": 274,
+      "registered": 275,
       "notFull": false,
-      "rateText": "39.42%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "39.27%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第二幼儿园",
       "type": "公办",
       "planned": 98,
-      "registered": 223,
+      "registered": 228,
       "notFull": false,
-      "rateText": "43.95%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "42.98%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝三河花园幼儿园",
       "type": "公办",
       "planned": 50,
-      "registered": 83,
+      "registered": 84,
       "notFull": false,
-      "rateText": "60.24%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "59.52%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区锦门小学附属幼儿园",
       "type": "公办",
       "planned": 48,
-      "registered": 74,
+      "registered": 78,
       "notFull": false,
-      "rateText": "64.86%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "61.54%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第一幼儿园旃檀园区",
@@ -44,16 +44,16 @@
       "registered": 159,
       "notFull": false,
       "rateText": "66.04%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第一幼儿园锦水河园区",
       "type": "公办",
       "planned": 129,
-      "registered": 187,
+      "registered": 188,
       "notFull": false,
-      "rateText": "68.98%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "68.62%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区教育科学研究院附属幼儿园",
@@ -62,16 +62,16 @@
       "registered": 164,
       "notFull": false,
       "rateText": "73.17%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第一幼儿园本部园区",
       "type": "公办",
       "planned": 99,
-      "registered": 115,
+      "registered": 116,
       "notFull": false,
-      "rateText": "86.09%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "rateText": "85.34%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区机关幼儿园上升街园区",
@@ -80,7 +80,7 @@
       "registered": 118,
       "notFull": false,
       "rateText": "86.44%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区机关幼儿园大丰园区",
@@ -89,7 +89,7 @@
       "registered": 108,
       "notFull": false,
       "rateText": "92.59%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第一幼儿园西南石油大学园区",
@@ -98,7 +98,16 @@
       "registered": 48,
       "notFull": false,
       "rateText": "93.75%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
+    },
+    {
+      "name": "成都市新都区西街小学附属幼儿园",
+      "type": "公办",
+      "planned": 100,
+      "registered": 105,
+      "notFull": false,
+      "rateText": "95.24%",
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第二幼儿园石犀园区",
@@ -107,16 +116,7 @@
       "registered": 92,
       "notFull": false,
       "rateText": "95.65%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
-    },
-    {
-      "name": "成都市新都区西街小学附属幼儿园",
-      "type": "公办",
-      "planned": 100,
-      "registered": 103,
-      "notFull": false,
-      "rateText": "97.09%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区三河街道和乐稚美幼儿园",
@@ -125,7 +125,7 @@
       "registered": 89,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区军屯小学附属幼儿园",
@@ -134,7 +134,7 @@
       "registered": 17,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区大丰街道方营幼儿园",
@@ -143,7 +143,7 @@
       "registered": 38,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区大丰街道第一幼儿园",
@@ -152,7 +152,7 @@
       "registered": 144,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区大丰街道第一幼儿园高家分园",
@@ -161,7 +161,7 @@
       "registered": 66,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区天元小学附属幼儿园宝光分园",
@@ -170,7 +170,7 @@
       "registered": 34,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区天元小学附属幼儿园尚城逸品分园",
@@ -179,7 +179,7 @@
       "registered": 29,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区天元小学附属幼儿园新新分园",
@@ -188,7 +188,7 @@
       "registered": 31,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区天元小学附属幼儿园新新分园毕达路办园点",
@@ -197,7 +197,7 @@
       "registered": 198,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区天元小学附属幼儿园格林阳光分园",
@@ -206,7 +206,7 @@
       "registered": 43,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区天元小学附属幼儿园电子路分园",
@@ -215,7 +215,7 @@
       "registered": 39,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区天元小学附属幼儿园西河分园",
@@ -224,7 +224,7 @@
       "registered": 28,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区天元小学附属幼儿园银河分园",
@@ -233,7 +233,7 @@
       "registered": 51,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区斑竹园街道第一幼儿园",
@@ -242,7 +242,7 @@
       "registered": 47,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区斑竹园街道第一幼儿园兴贸分园",
@@ -251,7 +251,7 @@
       "registered": 44,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区斑竹园街道第一幼儿园廖家湾分园",
@@ -260,7 +260,7 @@
       "registered": 73,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区斑竹园街道第一幼儿园忠义分园",
@@ -269,7 +269,7 @@
       "registered": 82,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区斑竹园街道第一幼儿园莲塘分园",
@@ -278,7 +278,7 @@
       "registered": 35,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区新民小学附属幼儿园",
@@ -287,7 +287,7 @@
       "registered": 36,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区新繁幼儿园教育集团大丰利民幼儿园",
@@ -296,7 +296,7 @@
       "registered": 60,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区新繁幼儿园教育集团大丰未来星幼儿园",
@@ -305,7 +305,7 @@
       "registered": 77,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区新繁第一幼儿园",
@@ -314,7 +314,7 @@
       "registered": 41,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区新繁第一幼儿园叁爱分园",
@@ -323,7 +323,7 @@
       "registered": 38,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区新繁第一幼儿园爱特分园",
@@ -332,7 +332,7 @@
       "registered": 42,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区新繁第一幼儿园繁星分园",
@@ -341,7 +341,7 @@
       "registered": 43,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区新繁第一幼儿园美林分园",
@@ -350,7 +350,7 @@
       "registered": 37,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区新繁第一幼儿园翰林分园",
@@ -359,7 +359,7 @@
       "registered": 48,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区新繁镇高宁幼儿园",
@@ -368,7 +368,7 @@
       "registered": 21,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区机关幼儿园军屯园区",
@@ -377,7 +377,7 @@
       "registered": 45,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区机关幼儿园教育集团大丰一里桥幼儿园",
@@ -386,7 +386,7 @@
       "registered": 29,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区机关幼儿园教育集团大丰南丰幼儿园",
@@ -395,7 +395,7 @@
       "registered": 26,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区机关幼儿园教育集团大丰桂蕊幼儿园",
@@ -404,7 +404,7 @@
       "registered": 187,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区机关幼儿园蜀龙园区",
@@ -413,7 +413,7 @@
       "registered": 115,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂林小学附属幼儿园",
@@ -422,7 +422,7 @@
       "registered": 11,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂林小学附属幼儿园万和分园",
@@ -431,7 +431,7 @@
       "registered": 71,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂林小学附属幼儿园新泰路分园",
@@ -440,7 +440,7 @@
       "registered": 46,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂林小学附属幼儿园正因分园",
@@ -449,7 +449,7 @@
       "registered": 45,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂林小学附属幼儿园爱立方分园",
@@ -458,7 +458,7 @@
       "registered": 53,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂林小学附属幼儿园香域中央分园",
@@ -467,7 +467,7 @@
       "registered": 57,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂林小学附属幼儿园龙虎分园",
@@ -476,7 +476,7 @@
       "registered": 60,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂湖幼儿园",
@@ -485,7 +485,7 @@
       "registered": 92,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂湖幼儿园泥巴沱园区",
@@ -494,7 +494,7 @@
       "registered": 91,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂湖幼儿园龙虎园区",
@@ -503,7 +503,7 @@
       "registered": 76,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂湖街道毗河幼儿园",
@@ -512,7 +512,7 @@
       "registered": 92,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区桂湖街道益儿益幼儿园",
@@ -521,7 +521,7 @@
       "registered": 48,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区泰兴小学附属幼儿园",
@@ -530,7 +530,7 @@
       "registered": 48,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区泰兴小学附属幼儿园童之梦分园",
@@ -539,7 +539,7 @@
       "registered": 56,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区清流学校附属幼儿园",
@@ -548,7 +548,7 @@
       "registered": 36,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区清白小学附属幼儿园",
@@ -557,7 +557,7 @@
       "registered": 14,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区石板滩小学附属幼儿园",
@@ -566,7 +566,7 @@
       "registered": 64,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区石板滩小学附属幼儿园东风分园",
@@ -575,7 +575,7 @@
       "registered": 57,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区石板滩小学附属幼儿园光明分园",
@@ -584,7 +584,7 @@
       "registered": 37,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区石板滩小学附属幼儿园合兴分园",
@@ -593,7 +593,7 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区石板滩小学附属幼儿园木兰分园",
@@ -602,7 +602,7 @@
       "registered": 58,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区石板滩街道第一幼儿园石林园区",
@@ -611,7 +611,7 @@
       "registered": 32,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区石板滩街道第一幼儿园解放园区",
@@ -620,7 +620,7 @@
       "registered": 18,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区石板滩街道第一幼儿园铭润园区",
@@ -629,7 +629,7 @@
       "registered": 70,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区竹友小学附属幼儿园大江分园",
@@ -638,7 +638,7 @@
       "registered": 59,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区竹友小学附属幼儿园马家分园",
@@ -647,7 +647,7 @@
       "registered": 35,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第一幼儿园狮子湖园区",
@@ -656,7 +656,7 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第一幼儿园马家园区",
@@ -665,7 +665,7 @@
       "registered": 49,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第三幼儿园北星园区",
@@ -674,7 +674,7 @@
       "registered": 99,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第三幼儿园大丰园区",
@@ -683,7 +683,7 @@
       "registered": 104,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第三幼儿园新城园区",
@@ -692,7 +692,7 @@
       "registered": 40,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第三幼儿园新繁园区",
@@ -701,7 +701,7 @@
       "registered": 49,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区第三幼儿园柏水园区",
@@ -710,7 +710,7 @@
       "registered": 46,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区锦门小学附属幼儿园二台子分园",
@@ -719,7 +719,7 @@
       "registered": 70,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区锦门小学附属幼儿园回龙分园",
@@ -728,7 +728,7 @@
       "registered": 52,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区锦门小学附属幼儿园天府江南分园",
@@ -737,7 +737,7 @@
       "registered": 31,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区锦门小学附属幼儿园长龙分园",
@@ -746,7 +746,7 @@
       "registered": 44,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区锦门小学附属幼儿园驿站分园",
@@ -755,7 +755,7 @@
       "registered": 34,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝大丰赵家幼儿园",
@@ -764,7 +764,7 @@
       "registered": 48,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝大丰赵家幼儿园听蓝湾分园",
@@ -773,7 +773,7 @@
       "registered": 83,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝大丰赵家幼儿园甫家二分园",
@@ -782,7 +782,7 @@
       "registered": 97,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝大丰赵家幼儿园甫家分园",
@@ -791,7 +791,7 @@
       "registered": 104,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝大丰赵家幼儿园高堆分园",
@@ -800,7 +800,7 @@
       "registered": 102,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝木兰江西幼儿园",
@@ -809,7 +809,7 @@
       "registered": 61,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝木兰江西幼儿园五龙分园",
@@ -818,7 +818,7 @@
       "registered": 67,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝木兰江西幼儿园梁胜分园",
@@ -827,7 +827,7 @@
       "registered": 63,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝汉城幼儿园",
@@ -836,7 +836,7 @@
       "registered": 41,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝汉城幼儿园团结分园",
@@ -845,7 +845,7 @@
       "registered": 57,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝汉城幼儿园天元分园",
@@ -854,7 +854,7 @@
       "registered": 65,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝汉城幼儿园正兴分园",
@@ -863,7 +863,7 @@
       "registered": 50,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝汉城幼儿园红星分园",
@@ -872,7 +872,7 @@
       "registered": 74,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝泰兴观西幼儿园",
@@ -881,7 +881,7 @@
       "registered": 75,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝泰兴观西幼儿园普河分园",
@@ -890,7 +890,7 @@
       "registered": 70,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区香锐香宝宝石板滩马家幼儿园",
@@ -899,7 +899,7 @@
       "registered": 56,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区高宁幼儿园繁新分园",
@@ -908,7 +908,7 @@
       "registered": 34,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区龙桥小学附属幼儿园",
@@ -917,7 +917,7 @@
       "registered": 24,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     },
     {
       "name": "成都市新都区龙桥小学附属幼儿园鱼龙分园",
@@ -926,7 +926,7 @@
       "registered": 29,
       "notFull": true,
       "rateText": "100.00%",
-      "lastUpdated": "2026-05-21T14:00:00+08:00"
+      "lastUpdated": "2026-05-22T22:24:02+08:00"
     }
   ]
 }
